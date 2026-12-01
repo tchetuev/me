@@ -9,6 +9,8 @@ const LANGS = ["en", "de", "fr", "uk"];
 /* ---------- UI strings ---------- */
 const I18N = {
   en: {
+    "name.full": "Igor Tchetuev",
+    "hero.badge": "Rubinstein Competition <b>1st Prize</b>",
     "nav.biography": "Biography",
     "nav.discography": "Discography",
     "nav.videos": "Videos",
@@ -40,6 +42,8 @@ const I18N = {
     "misc.loading": "Loading…"
   },
   de: {
+    "name.full": "Igor Tchetuev",
+    "hero.badge": "Rubinstein-Wettbewerb <b>1. Preis</b>",
     "nav.biography": "Biografie",
     "nav.discography": "Diskografie",
     "nav.videos": "Videos",
@@ -71,6 +75,8 @@ const I18N = {
     "misc.loading": "Lädt…"
   },
   fr: {
+    "name.full": "Igor Tchetuev",
+    "hero.badge": "Concours Rubinstein <b>1<sup>er</sup> Prix</b>",
     "nav.biography": "Biographie",
     "nav.discography": "Discographie",
     "nav.videos": "Vidéos",
@@ -102,6 +108,8 @@ const I18N = {
     "misc.loading": "Chargement…"
   },
   uk: {
+    "name.full": "Ігор Четуєв",
+    "hero.badge": "Конкурс Рубінштейна <b>1-ша премія</b>",
     "nav.biography": "Біографія",
     "nav.discography": "Дискографія",
     "nav.videos": "Відео",
